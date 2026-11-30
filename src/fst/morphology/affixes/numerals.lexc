@@ -25,6 +25,29 @@ LEXICON numsg  !!≈ * **@CODE@** gives Sg Nom, Acc, Gen.
 +Sg+Gen: K ;
 
 
+LEXICON OHTA  !!≈ * **@CODE@**
+        @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@                   K                ; ! ohtâ
+        @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@^WG^RLEN           K                ; !kuulmâ
+        @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@^WG^RLEN           K                ; !kuulmâ
+     @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@^WG^RLEN%>         NUMERALCOMPOUNDS ;
+        @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@^WG^CLEN^SVLOW%>in K                ; !  ovttáin
+        @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@^WG^CLEN^SVLOW%>id K                ; !ovttáid
+        @U.Case.SgGen@+Num+Sg+Gen:@U.Case.SgGen@^WG^RLEN           K                ; !kuulmâ
+   @U.Case.SgIll@+Num+Sg+Ill+Attr:@U.Case.SgIll@^WG^RLEN           K                ; !kuulmâ   oovtâ kistui
+   @U.Case.SgLoc@+Num+Sg+Loc+Attr:@U.Case.SgLoc@^WG^RLEN           K                ; !kuulmâ  oovtâ kistust
+        @U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@^WG%>ttáá          K                ; !kuulmâ  oovtâ kistust
+        @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@^CSH^RLEN%>n       K                ; ! kuulmân
+        @U.Case.SgGen@+Num+Sg+Loc:@U.Case.SgGen@^WG^RLEN%>st       K                ; ! kuulmâst Case.SgLoc?
+             @U.Case.Ess@+Num+Ess:@U.Case.Ess@%>n                  K                ; ! vittân
+        @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@^WG^RLEN%>h        K                ; !viiđah
+        @U.Case.PlAcc@+Num+Pl+Acc:@U.Case.PlAcc@^WG^RLEN%>id       K                ; ! viiđâid
+        @U.Case.PlGen@+Num+Pl+Gen:@U.Case.PlGen@^WG^RLEN%>i        K                ; !viiđâi
+ @U.Case.PlGen@+Num+Pl+Gen+Use/NG:@U.Case.PlGen@^WG%>i             K                ; !viđâi
+        @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@^WG^RLEN%>in       K                ; !viiđâin
+        @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@^WG%>iguin         K                ; !viđâiguin
+        @U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@^WG%>ittáá         K                ; !viđâiguin
+     @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@^WG^RLEN%>         NUMERALCOMPOUNDS ;
+
 
 LEXICON KYEHTI   !!≈ * **@CODE@**
       @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@                  K                ;
@@ -34,6 +57,7 @@ LEXICON KYEHTI   !!≈ * **@CODE@**
  @U.Case.SgLoc@+Num+Sg+Loc+Attr:@U.Case.SgLoc@^WG^RLEN          K                ; !oovtâ K ;
       @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@^EA^RLEN%>n       K                ; ! oohtân K ;
       @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@^WG^RLEN%>st      K                ; ! oovtâst K ;
+      @U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@^WG^RVSH%>ttáá    K                ; !kuulmâ  oovtâ kistust
       @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@^WG^CLEN^RVSH%>in K                ; !   neljijn
            @U.Case.Ess@+Num+Ess:@U.Case.Ess@%>n                 K                ; ! ohtân	 K ;
       @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@^WG^RLEN%>h       K                ; !oovtah K ;
@@ -43,6 +67,7 @@ LEXICON KYEHTI   !!≈ * **@CODE@**
       @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@^WG^CLEN^RVSH%>id K                ; !ovttáid K ;
       @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@^WG^RLEN%>in      K                ; !oovtâin K ;
       @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@^WG^RVSH%>iguin   K                ; !ovtâiguin K ;
+      @U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@^WG^RVSH%>ittáá   K                ; !ovtâiguin K ;
    @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@^WG^RLEN%>        NUMERALCOMPOUNDS ;
 
  @U.Case.SgNom@lov:@U.Case.SgNom@lov     ONES ;
@@ -57,29 +82,6 @@ LEXICON KYEHTI   !!≈ * **@CODE@**
  @U.Case.PlAcc@lov:@U.Case.PlAcc@luuvijd ONES ;
  @U.Case.PlIll@lov:@U.Case.PlIll@luvvijd ONES ;
  @U.Case.PlLoc@lov:@U.Case.PlLoc@luvvijn ONES ;
-
-LEXICON OHTA  !!≈ * **@CODE@**
-        @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@                   K                ; ! ohtâ
-        @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@^WG^RLEN           K                ; !kuulmâ
-        @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@^WG^RLEN           K                ; !kuulmâ
-     @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@^WG^RLEN%>         NUMERALCOMPOUNDS ;
-        @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@^WG^CLEN^SVLOW%>in K                ; !  ovttáin
-        @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@^WG^CLEN^SVLOW%>id K                ; !ovttáid
-        @U.Case.SgGen@+Num+Sg+Gen:@U.Case.SgGen@^WG^RLEN           K                ; !kuulmâ
-   @U.Case.SgIll@+Num+Sg+Ill+Attr:@U.Case.SgIll@^WG^RLEN           K                ; !kuulmâ   oovtâ kistui
-   @U.Case.SgLoc@+Num+Sg+Loc+Attr:@U.Case.SgLoc@^WG^RLEN           K                ; !kuulmâ  oovtâ kistust
-        @U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@^WG                K                ; !kuulmâ  oovtâ kistust
-        @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@^CSH^RLEN%>n       K                ; ! kuulmân
-        @U.Case.SgGen@+Num+Sg+Loc:@U.Case.SgGen@^WG^RLEN%>st       K                ; ! kuulmâst Case.SgLoc?
-             @U.Case.Ess@+Num+Ess:@U.Case.Ess@%>n                  K                ; ! vittân
-        @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@^WG^RLEN%>h        K                ; !viiđah
-        @U.Case.PlAcc@+Num+Pl+Acc:@U.Case.PlAcc@^WG^RLEN%>id       K                ; ! viiđâid
-        @U.Case.PlGen@+Num+Pl+Gen:@U.Case.PlGen@^WG^RLEN%>i        K                ; !viiđâi
- @U.Case.PlGen@+Num+Pl+Gen+Use/NG:@U.Case.PlGen@^WG%>i             K                ; !viđâi
-        @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@^WG^RLEN%>in       K                ; !viiđâin
-        @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@^WG%>iguin         K                ; !viđâiguin
-        @U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@^WG%>ittáá         K                ; !viđâiguin
-     @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@^WG^RLEN%>         NUMERALCOMPOUNDS ;
 
 
 LEXICON KULMA   !!≈ * **@CODE@** maaŋgâi
@@ -97,9 +99,10 @@ KULMA_VITTA ;
 LEXICON KULMA_VITTA   !!≈ * **@CODE@**
 @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@ K ; !vittâ
 @U.Case.SgGen@+Num+Sg+Gen:@U.Case.SgGen@^WG^RLEN K ; !kuulmâ  
-@U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@^WG^RLEN K ; !kuulmâ  
+!@U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@^WG^RLEN K ; !kulma not kuulmâ 
 @U.Case.SgIll@+Num+Sg+Ill+Attr:@U.Case.SgIll@^WG^RLEN K ; !kuulmâ   oovtâ kistui
 @U.Case.SgLoc@+Num+Sg+Loc+Attr:@U.Case.SgLoc@^WG^RLEN K ; !kuulmâ  oovtâ kistust
+@U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@^WG%>ttáá          K                ; !kuulmâ  oovtâ kistust
 @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@^CSH^RLEN%>n K ; ! kuulmân  
 @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@^WG^RLEN%>st K ; ! kuulmâst 
 @U.Case.Ess@+Num+Ess:@U.Case.Ess@%>n  K ; ! vittân	 
@@ -108,6 +111,7 @@ LEXICON KULMA_VITTA   !!≈ * **@CODE@**
 @U.Case.PlGen@+Num+Pl+Gen:@U.Case.PlGen@^WG^RLEN%>i K ; !viiđâi  
 @U.Case.PlGen@+Num+Pl+Gen+Use/NG:@U.Case.PlGen@^WG%>i K ; !viđâi  
 @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@^WG^RLEN%>in K ; !viiđâin  
+@U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@^WG%>ittáá K ;          ! kuolijttáá
 @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@^WG%>iguin K ; !viđâiguin  
 @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@^WG^RLEN NUMERALCOMPOUNDS ;
 
@@ -121,6 +125,7 @@ LEXICON CICCAM  !!≈ * **@CODE@** to be checked
 @U.Case.SgLoc@+Num+Sg+Loc+Attr:@U.Case.SgLoc@ K ; !čiččâm K ;
 @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@%>ân K ; ! oohtân K ;
 @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@i%>st K ; ! oovtâst K ;
+@U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@%>ttáá          K                ; !kuulmâ  oovtâ kistust
 @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@á%>in K ; !  ovttáin K ;
 @U.Case.Ess@+Num+Ess:@U.Case.Ess@i%>n  K ; ! ohtân	 K ;
 @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@e%>h K ; !oovtah K ;
@@ -129,6 +134,7 @@ LEXICON CICCAM  !!≈ * **@CODE@** to be checked
 @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@á%>id K ; !ovttáid K ;
 @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@á%>in K ; !oovtâin K ;
 @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@i%>iguin K ; !ovtâiguin K ;
+@U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@i%>ittáá K ; !ovtâiguin K ;
 @U.Case.SgGen@+Num+Cmp/SgGen:@U.Case.SgGen@%> NUMERALCOMPOUNDS ;
 
 
@@ -139,6 +145,7 @@ LEXICON LOV   !!≈ * **@CODE@**
 @U.Case.SgAcc@lov+Num+Sg+Acc:@U.Case.SgAcc@lov K ;
 @U.Case.SgIll@lov+Num+Sg+Ill:@U.Case.SgIll@lohán K ;
 @U.Case.SgLoc@lov+Num+Sg+Loc:@U.Case.SgLoc@lovveest K ;
+@U.Case.SgGen@lov+Num+Sg+Abe:@U.Case.SgGen@lovettáá K ;
 @U.Case.SgCom@lov+Num+Sg+Com:@U.Case.SgCom@luvvijn K ;
   @U.Case.Ess@lov+Num+Ess:@U.Case.Ess@lovveen K ;
 @U.Case.PlNom@lov+Num+Pl+Nom:@U.Case.PlNom@loveh K ;
@@ -168,6 +175,8 @@ LEXICON LOVE-COMMON  !!≈ * **@CODE@**
 @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@lohá%>n K ;     ! kyevtlohán K ; kyevtlohán
 @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@lovve%>est K ;  ! lovveest K ; kyevtlovveest
 @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@luvvi%>jn K ;   !   luvvijn kuovttijnluvvijn
+@U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@lovve%>est K ;  ! lovveest K ; kyevtlovveest
+@U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@lovettáá K ;  ! lovveest K ; kyevtlovveest
 @U.Case.Ess@+Num+Ess:@U.Case.Ess@lovve%>en  K ;         ! lovveen K ; kyehtinlovveen
 @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@love%>h K ;     !loveh K ; kyevtihloveh
 @U.Case.PlAcc@+Num+Pl+Acc:@U.Case.PlAcc@luuvi%>jd K ;   !luuvijd K ; kuovtijdluuvijd
@@ -176,6 +185,7 @@ LEXICON LOVE-COMMON  !!≈ * **@CODE@**
 @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@luvvi%>jd K ;   !luvvijd K ; kuovttijdluvvijd
 @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@luuvi%>jn K ;   !luuvijn K ; kuovtijnluuvijn
 @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@luvi%>jguin K ; !luvijguin K ; kuovtijluvijguin
+@U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@luvi%>jttáá K ; !luvijguin K ; kuovtijluvijguin
 
 LEXICON CYETI  !!≈ * **@CODE@**
 @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@ K ;                         ! kyeli
