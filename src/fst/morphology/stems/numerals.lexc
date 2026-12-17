@@ -234,17 +234,43 @@ LEXICON UNDERTHOUSAND !!≈ * **@CODE@**
  čyeti+Use/NG+Num+Sg+Gen:čyet      K        ;
 
 
-LEXICON ONECYETI
- @U.Case.SgNom@:@U.Case.SgNom@čyeti      HUNDRED            ;
- @U.Case.SgGen@:@U.Case.SgGen@čyeđe      HUNDRED            ; ! 
- @U.Case.SgCom@:@U.Case.SgCom@čuođijn    HUNDRED            ; !
-   @U.Case.Ess@:@U.Case.Ess@čyettin      HUNDRED            ; !
- @U.Case.PlNom@:@U.Case.PlNom@čyeđeh     HUNDRED            ; !
- @U.Case.PlAcc@:@U.Case.PlAcc@čuođijd    HUNDRED            ; !
- @U.Case.PlGen@:@U.Case.PlGen@čuođij     HUNDRED            ; !
- @U.Case.PlIll@:@U.Case.PlIll@čuođijd    HUNDRED            ; !
- @U.Case.PlLoc@:@U.Case.PlLoc@čuođijn    HUNDRED            ; !
+LEXICON ONECYETI !!≈ * **@CODE@** 100-199
+!! The forms are listed as full forms. They must NOT continue to HUNDRED,
+!! since HUNDRED points to CYETI, which adds the case ending once more
+!! (giving *čyeđee, *čyettinn, *čuođijdid etc.).
+!! 100 alone: full form + tags:
+          @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@čyeti      K ;
+          @U.Case.SgGen@+Num+Sg+Gen:@U.Case.SgGen@čyeđe      K ;
+          @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@čyeti      K ;
+          @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@čuátán     K ;
+          @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@čyeđeest   K ;
+          @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@čuođijn    K ;
+          @U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@čyeđettáá  K ;
+               @U.Case.Ess@+Num+Ess:@U.Case.Ess@čyettin      K ;
+          @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@čyeđeh     K ;
+          @U.Case.PlGen@+Num+Pl+Gen:@U.Case.PlGen@čuođij     K ;
+          @U.Case.PlAcc@+Num+Pl+Acc:@U.Case.PlAcc@čuođijd    K ;
+          @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@čuođijd    K ;
+          @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@čuođijn    K ;
+          @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@čuođijguin K ;
+ @U.Case.PlGen@+Num+Pl+Com+Err/Orth:@U.Case.PlGen@čuođijgijn K ;
+          @U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@čuođijttáá K ;
+!! 101-199: no tags here, they come from the last part:
+ @U.Case.SgNom@:@U.Case.SgNom@čyeti      ONECYETICMP      ;
+ @U.Case.SgGen@:@U.Case.SgGen@čyeđe      ONECYETICMP      ; !
+ @U.Case.SgCom@:@U.Case.SgCom@čuođijn    ONECYETICMP      ; !
+   @U.Case.Ess@:@U.Case.Ess@čyettin      ONECYETICMP      ; !
+ @U.Case.PlNom@:@U.Case.PlNom@čyeđeh     ONECYETICMP      ; !
+ @U.Case.PlAcc@:@U.Case.PlAcc@čuođijd    ONECYETICMP      ; !
+ @U.Case.PlGen@:@U.Case.PlGen@čuođij     ONECYETICMP      ; !
+ @U.Case.PlIll@:@U.Case.PlIll@čuođijd    ONECYETICMP      ; !
+ @U.Case.PlLoc@:@U.Case.PlLoc@čuođijn    ONECYETICMP      ; !
  @U.Case.SgGen@:@U.Case.SgGen@čyet%>     NUMERALCOMPOUNDS ;
+
+LEXICON ONECYETICMP !!≈ * **@CODE@** as HUNDRED, but without K and CYETI
+  TENS  ;
+  TEENS ;
+  ONES  ;
 
 
 LEXICON HUNDREDS  !!≈ * **@CODE@** 200-999
