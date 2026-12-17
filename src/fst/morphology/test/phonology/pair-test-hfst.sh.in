@@ -19,7 +19,16 @@ if test -f ${SOURCEFILE} ; then
     if test -f ${HFSTFILE}; then
         if test -x ${HTWOLC}; then
             if $(egrep -q "(^!€|^!$)" ${SOURCEFILE}); then
-                ${HTWOLC} \
+                # NB! --xerox-mode is REQUIRED, also with Hfst. It has nothing
+                # to do with the Xerox tools, it only tells hfst-pair-test that
+                # the -I file is a twolc source file, and that the test pairs
+                # are the lines starting with !€ (positive) and !$ (negative).
+                # Without it, -I is read as a plain list of pair strings: all
+                # lines starting with ! (i.e. the real test pairs) are skipped
+                # as comments, and every other line of the twolc file (alphabet,
+                # sets, rules, ...) is tested as a pair string, giving
+                # thousands of bogus failures.
+                ${HTWOLC} --xerox-mode \
                     -I ${SOURCEFILE} \
                     -i ${HFSTFILE}   \
                     -o ${TESTRESULT}
