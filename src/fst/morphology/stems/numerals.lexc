@@ -267,7 +267,7 @@ LEXICON ONECYETI !!≈ * **@CODE@** 100-199
  @U.Case.PlLoc@:@U.Case.PlLoc@čuođijn    ONECYETICMP      ; !
  @U.Case.SgGen@:@U.Case.SgGen@čyet%>     NUMERALCOMPOUNDS ;
 
-LEXICON ONECYETICMP !!≈ * **@CODE@** as HUNDRED, but without K and CYETI
+LEXICON ONECYETICMP !!≈ * **@CODE@** as HUNDRED, but without K and CYETI, used by ONECYETI and CYEDE
   TENS  ;
   TEENS ;
   ONES  ;
@@ -359,24 +359,44 @@ LEXICON CUODI  !!≈ * **@CODE@** kept for čyet
         čyeđe: CYEDE   ;
  čyeđe+Use/NG+Err/Orth:čyet  HUNDRED ;
 
-LEXICON CYEDE
-          @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@čyeđe      HUNDRED ; ! kyeli
-          @U.Case.SgGen@+Num+Sg+Gen:@U.Case.SgGen@čyeđe      HUNDRED ; ! kyele
-          @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@čyeđe      HUNDRED ; ! kyele
-          @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@čuátán     HUNDRED ; ! kuálán
-          @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@čyeđeest   HUNDRED ; ! kyeleest
-          @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@čuođijn    HUNDRED ; ! kuolijn
-          @U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@čyeđettáá  HUNDRED ; ! kyelettáá
-               @U.Case.Ess@+Num+Ess:@U.Case.Ess@čyettin      HUNDRED ; ! kyellin
-          @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@čyeđeh     HUNDRED ; ! kyeleh
-          @U.Case.PlGen@+Num+Pl+Gen:@U.Case.PlGen@čuođij     HUNDRED ; ! kuolij
-          @U.Case.PlAcc@+Num+Pl+Acc:@U.Case.PlAcc@čuođijd    HUNDRED ; ! kuolijd
-          @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@čuođijd    HUNDRED ; ! kuolijd
-          @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@čuođijn    HUNDRED ; ! kuolijn
-          @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@čuođijguin HUNDRED ; ! kuolijguin
- @U.Case.PlGen@+Num+Pl+Com+Err/Orth:@U.Case.PlGen@čuođijgijn HUNDRED ; ! kuolijguin
-          @U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@čuođijttáá HUNDRED ; ! kuolijttáá
+LEXICON CYEDE !!≈ * **@CODE@** 200-999
+!! As for ONECYETI: the tagged full forms must end the word (K). If they
+!! continue to HUNDRED, the tags end up in the middle of compounds like
+!! kyehtičyeđekyehti (*kyehtičyeđe+Num+Sg+Comkyehti+Num+Sg+Com), and
+!! CYETI adds a second set of tags (*kulmâčyeđe+Num+Sg+Nom+Num+Sg+Nom).
+!! 200, 300, ... 900 alone: full form + tags:
+          @U.Case.SgNom@+Num+Sg+Nom:@U.Case.SgNom@čyeđe      K ; ! kyeli
+          @U.Case.SgGen@+Num+Sg+Gen:@U.Case.SgGen@čyeđe      K ; ! kyele
+          @U.Case.SgAcc@+Num+Sg+Acc:@U.Case.SgAcc@čyeđe      K ; ! kyele
+          @U.Case.SgIll@+Num+Sg+Ill:@U.Case.SgIll@čuátán     K ; ! kuálán
+          @U.Case.SgLoc@+Num+Sg+Loc:@U.Case.SgLoc@čyeđeest   K ; ! kyeleest
+          @U.Case.SgCom@+Num+Sg+Com:@U.Case.SgCom@čuođijn    K ; ! kuolijn
+          @U.Case.SgGen@+Num+Sg+Abe:@U.Case.SgGen@čyeđettáá  K ; ! kyelettáá
+               @U.Case.Ess@+Num+Ess:@U.Case.Ess@čyettin      K ; ! kyellin
+          @U.Case.PlNom@+Num+Pl+Nom:@U.Case.PlNom@čyeđeh     K ; ! kyeleh
+          @U.Case.PlGen@+Num+Pl+Gen:@U.Case.PlGen@čuođij     K ; ! kuolij
+          @U.Case.PlAcc@+Num+Pl+Acc:@U.Case.PlAcc@čuođijd    K ; ! kuolijd
+          @U.Case.PlIll@+Num+Pl+Ill:@U.Case.PlIll@čuođijd    K ; ! kuolijd
+          @U.Case.PlLoc@+Num+Pl+Loc:@U.Case.PlLoc@čuođijn    K ; ! kuolijn
+          @U.Case.PlGen@+Num+Pl+Com:@U.Case.PlGen@čuođijguin K ; ! kuolijguin
+ @U.Case.PlGen@+Num+Pl+Com+Err/Orth:@U.Case.PlGen@čuođijgijn K ; ! kuolijguin
+          @U.Case.PlGen@+Num+Pl+Abe:@U.Case.PlGen@čuođijttáá K ; ! kuolijttáá
        @U.Case.SgGen@+Num+Cmp/SgGen+Cmp:@U.Case.SgGen@čyet#     NUMERALCOMPOUNDS ;
+!! 201-999: no tags here, they come from the last part. Only one form per
+!! case flag, the forms with case endings for Abe and Pl Com/Abe (that
+!! share flag with Gen and Pl Gen) are left out:
+ @U.Case.SgNom@:@U.Case.SgNom@čyeđe      ONECYETICMP ;
+ @U.Case.SgGen@:@U.Case.SgGen@čyeđe      ONECYETICMP ;
+ @U.Case.SgAcc@:@U.Case.SgAcc@čyeđe      ONECYETICMP ;
+ @U.Case.SgIll@:@U.Case.SgIll@čuátán     ONECYETICMP ;
+ @U.Case.SgLoc@:@U.Case.SgLoc@čyeđeest   ONECYETICMP ;
+ @U.Case.SgCom@:@U.Case.SgCom@čuođijn    ONECYETICMP ;
+   @U.Case.Ess@:@U.Case.Ess@čyettin      ONECYETICMP ;
+ @U.Case.PlNom@:@U.Case.PlNom@čyeđeh     ONECYETICMP ;
+ @U.Case.PlGen@:@U.Case.PlGen@čuođij     ONECYETICMP ;
+ @U.Case.PlAcc@:@U.Case.PlAcc@čuođijd    ONECYETICMP ;
+ @U.Case.PlIll@:@U.Case.PlIll@čuođijd    ONECYETICMP ;
+ @U.Case.PlLoc@:@U.Case.PlLoc@čuođijn    ONECYETICMP ;
 
 LEXICON HUNDRED  !!≈ * **@CODE@**
   K     ; ! monitor this

@@ -1,0 +1,211 @@
+Config:
+  hfst:
+    Gen: ../../generator-dict-gt-norm.hfstol
+    Morph: ../../analyser-dict-gt-norm.hfstol
+  xerox:
+    Gen: ../../generator-dict-gt-norm.xfst
+    Morph: ../../analyser-dict-gt-norm.xfst
+    App: lookup
+
+# Compound numerals from 200 and up, i.e. multiplier + čyeđe (+ more).
+#
+# The expected forms are DERIVED from the existing fasit, by this rule:
+#   - non-final parts take the attributive form of the numeral (the "as num
+#     attr." blocks in Num-uptoten_gt-norm.gen.yaml), as in the fasit for
+#     whole tens in Num_fulltenths_20_90_gt-norm.gen.yaml (kyevtlohán,
+#     kuovtijluvijguin)
+#   - the last part takes the full form (Num-uptoten / Num_cyeti)
+#   - čyeti is čyeđe in Nom/Acc after a multiplier (kyehtičyeđe, attested in
+#     the corpus, as are kulmâčyeđe, neljičyeđe, čiččâmčyeđe, kavccijnčuođijn)
+# kuttâ (600) is left out, as there are no attr forms for it in the fasit.
+# The forms have NOT been checked by a native speaker.
+
+Tests:
+
+  Numeral - kyehtičyeđe:
+    kyehtičyeđe+Num+Sg+Nom: kyehtičyeđe
+    kyehtičyeđe+Num+Sg+Gen: kyevtičyeđe
+    kyehtičyeđe+Num+Sg+Acc: kyehtičyeđe
+    kyehtičyeđe+Num+Sg+Ill: kyevtičuátán
+    kyehtičyeđe+Num+Sg+Loc: kyevtičyeđeest
+    kyehtičyeđe+Num+Sg+Com: kuovttijnčuođijn
+    kyehtičyeđe+Num+Sg+Abe: kyevtičyeđettáá
+    kyehtičyeđe+Num+Ess: kyehtinčyettin
+    kyehtičyeđe+Num+Pl+Nom: kyevtihčyeđeh
+    kyehtičyeđe+Num+Pl+Gen: kuovtijčuođij
+    kyehtičyeđe+Num+Pl+Acc: kuovtijdčuođijd
+    kyehtičyeđe+Num+Pl+Ill: kuovttijdčuođijd
+    kyehtičyeđe+Num+Pl+Loc: kuovtijnčuođijn
+    kyehtičyeđe+Num+Pl+Com: kuovtijčuođijguin
+    kyehtičyeđe+Num+Pl+Abe: kuovtijčuođijttáá
+
+  Numeral - kulmâčyeđe:
+    kulmâčyeđe+Num+Sg+Nom: kulmâčyeđe
+    kulmâčyeđe+Num+Sg+Gen: kuulmâčyeđe
+    kulmâčyeđe+Num+Sg+Acc: kulmâčyeđe
+    kulmâčyeđe+Num+Sg+Ill: kuulmâčuátán
+    kulmâčyeđe+Num+Sg+Loc: kuulmâčyeđeest
+    kulmâčyeđe+Num+Sg+Com: kulmáinčuođijn
+    kulmâčyeđe+Num+Sg+Abe: kuulmâčyeđettáá
+    kulmâčyeđe+Num+Ess: kulmânčyettin
+    kulmâčyeđe+Num+Pl+Nom: kuulmahčyeđeh
+    kulmâčyeđe+Num+Pl+Gen: kuulmâičuođij
+    kulmâčyeđe+Num+Pl+Acc: kuulmâidčuođijd
+    kulmâčyeđe+Num+Pl+Ill: kulmáidčuođijd
+    kulmâčyeđe+Num+Pl+Loc: kuulmâinčuođijn
+    kulmâčyeđe+Num+Pl+Com: [kulmâičuođijguin, kuulmâičuođijguin]
+    kulmâčyeđe+Num+Pl+Abe: [kulmâičuođijttáá, kuulmâičuođijttáá]
+
+  Numeral - neljičyeđe:
+    neljičyeđe+Num+Sg+Nom: neljičyeđe
+    neljičyeđe+Num+Sg+Gen: neeljičyeđe
+    neljičyeđe+Num+Sg+Acc: neljičyeđe
+    neljičyeđe+Num+Sg+Ill: neeljičuátán
+    neljičyeđe+Num+Sg+Loc: neeljičyeđeest
+    neljičyeđe+Num+Sg+Com: neljijnčuođijn
+    neljičyeđe+Num+Sg+Abe: neeljičyeđettáá
+    neljičyeđe+Num+Ess: neljinčyettin
+    neljičyeđe+Num+Pl+Nom: neeljihčyeđeh
+    neljičyeđe+Num+Pl+Gen: [neeljijčuođij, neljijčuođij]
+    neljičyeđe+Num+Pl+Acc: neeljijdčuođijd
+    neljičyeđe+Num+Pl+Ill: neeljijdčuođijd
+    neljičyeđe+Num+Pl+Loc: neeljijnčuođijn
+    neljičyeđe+Num+Pl+Com: [neeljijčuođijguin, neljijčuođijguin]
+    neljičyeđe+Num+Pl+Abe: [neeljijčuođijttáá, neljijčuođijttáá]
+
+  Numeral - vittâčyeđe:
+    vittâčyeđe+Num+Sg+Nom: vittâčyeđe
+    vittâčyeđe+Num+Sg+Gen: viiđâčyeđe
+    vittâčyeđe+Num+Sg+Acc: vittâčyeđe
+    vittâčyeđe+Num+Sg+Ill: viiđâčuátán
+    vittâčyeđe+Num+Sg+Loc: viiđâčyeđeest
+    vittâčyeđe+Num+Sg+Com: viiđáinčuođijn
+    vittâčyeđe+Num+Sg+Abe: viiđâčyeđettáá
+    vittâčyeđe+Num+Ess: vittânčyettin
+    vittâčyeđe+Num+Pl+Nom: viiđahčyeđeh
+    vittâčyeđe+Num+Pl+Gen: [viiđâičuođij, viđâičuođij]
+    vittâčyeđe+Num+Pl+Acc: viiđâidčuođijd
+    vittâčyeđe+Num+Pl+Ill: viiđáidčuođijd
+    vittâčyeđe+Num+Pl+Loc: viiđâinčuođijn
+    vittâčyeđe+Num+Pl+Com: [viiđâičuođijguin, viđâičuođijguin]
+    vittâčyeđe+Num+Pl+Abe: [viiđâičuođijttáá, viđâičuođijttáá]
+
+  Numeral - čiččâmčyeđe:
+    čiččâmčyeđe+Num+Sg+Nom: čiččâmčyeđe
+    čiččâmčyeđe+Num+Sg+Gen: čiččâmčyeđe
+    čiččâmčyeđe+Num+Sg+Acc: čiččâmčyeđe
+    čiččâmčyeđe+Num+Sg+Ill: čiččâmčuátán
+    čiččâmčyeđe+Num+Sg+Loc: čiččâmčyeđeest
+    čiččâmčyeđe+Num+Sg+Com: čiččâmáinčuođijn
+    čiččâmčyeđe+Num+Sg+Abe: čiččâmčyeđettáá
+    čiččâmčyeđe+Num+Ess: čiččâmčyettin
+    čiččâmčyeđe+Num+Pl+Nom: čiččâmehčyeđeh
+    čiččâmčyeđe+Num+Pl+Gen: čiččâmijčuođij
+    čiččâmčyeđe+Num+Pl+Acc: čiččâmijdčuođijd
+    čiččâmčyeđe+Num+Pl+Ill: čiččâmáidčuođijd
+    čiččâmčyeđe+Num+Pl+Loc: čiččâmijnčuođijn
+    čiččâmčyeđe+Num+Pl+Com: čiččâmijčuođijguin
+    čiččâmčyeđe+Num+Pl+Abe: čiččâmijčuođijttáá
+
+  Numeral - käävcičyeđe:
+    käävcičyeđe+Num+Sg+Nom: käävcičyeđe
+    käävcičyeđe+Num+Sg+Gen: käävcičyeđe
+    käävcičyeđe+Num+Sg+Acc: käävcičyeđe
+    käävcičyeđe+Num+Sg+Ill: käävcičuátán
+    käävcičyeđe+Num+Sg+Loc: käävcičyeđeest
+    käävcičyeđe+Num+Sg+Com: kavccijnčuođijn
+    käävcičyeđe+Num+Sg+Abe: käävcičyeđettáá
+    käävcičyeđe+Num+Ess: käävcinčyettin
+    käävcičyeđe+Num+Pl+Nom: käävcihčyeđeh
+    käävcičyeđe+Num+Pl+Gen: [kaavcijčuođij, kavcijčuođij]
+    käävcičyeđe+Num+Pl+Acc: kaavcijdčuođijd
+    käävcičyeđe+Num+Pl+Ill: kavccijdčuođijd
+    käävcičyeđe+Num+Pl+Loc: kaavcijnčuođijn
+    käävcičyeđe+Num+Pl+Com: [kaavcijčuođijguin, kavcijčuođijguin]
+    käävcičyeđe+Num+Pl+Abe: [kaavcijčuođijttáá, kavcijčuođijttáá]
+
+  Numeral - oovcečyeđe:
+    oovcečyeđe+Num+Sg+Nom: oovcečyeđe
+    oovcečyeđe+Num+Sg+Gen: oovcečyeđe
+    oovcečyeđe+Num+Sg+Acc: oovcečyeđe
+    oovcečyeđe+Num+Sg+Ill: oovcečuátán
+    oovcečyeđe+Num+Sg+Loc: oovcečyeđeest
+    oovcečyeđe+Num+Sg+Com: ovccijnčuođijn
+    oovcečyeđe+Num+Sg+Abe: oovcečyeđettáá
+    oovcečyeđe+Num+Ess: oovcenčyettin
+    oovcečyeđe+Num+Pl+Nom: oovcehčyeđeh
+    oovcečyeđe+Num+Pl+Gen: [oovcijčuođij, ovcijčuođij]
+    oovcečyeđe+Num+Pl+Acc: oovcijdčuođijd
+    oovcečyeđe+Num+Pl+Ill: ovccijdčuođijd
+    oovcečyeđe+Num+Pl+Loc: oovcijnčuođijn
+    oovcečyeđe+Num+Pl+Com: [oovcijčuođijguin, ovcijčuođijguin]
+    oovcečyeđe+Num+Pl+Abe: [oovcijčuođijttáá, ovcijčuođijttáá]
+
+  Numeral - kyehtičyeđekyehti:
+    kyehtičyeđekyehti+Num+Sg+Nom: kyehtičyeđekyehti
+    kyehtičyeđekyehti+Num+Sg+Gen: kyevtičyeđekyevti
+    kyehtičyeđekyehti+Num+Sg+Acc: kyehtičyeđekyehti
+    kyehtičyeđekyehti+Num+Sg+Ill: kyevtičyeđekuáhtán
+    kyehtičyeđekyehti+Num+Sg+Loc: kyevtičyeđekyevtist
+    kyehtičyeđekyehti+Num+Sg+Com: kuovttijnčuođijnkuovttijn
+    kyehtičyeđekyehti+Num+Sg+Abe: kyevtičyeđekyevtittáá
+    kyehtičyeđekyehti+Num+Ess: kyehtinčyettinkyehtin
+    kyehtičyeđekyehti+Num+Pl+Nom: kyevtihčyeđehkyevtih
+    kyehtičyeđekyehti+Num+Pl+Gen: kuovtijčuođijkuovtij
+    kyehtičyeđekyehti+Num+Pl+Acc: kuovtijdčuođijdkuovtijd
+    kyehtičyeđekyehti+Num+Pl+Ill: kuovttijdčuođijdkuovttijd
+    kyehtičyeđekyehti+Num+Pl+Loc: kuovtijnčuođijnkuovtijn
+    kyehtičyeđekyehti+Num+Pl+Com: kuovtijčuođijkuovtijguin
+    kyehtičyeđekyehti+Num+Pl+Abe: kuovtijčuođijkuovtijttáá
+
+  Numeral - kulmâčyeđevittâ:
+    kulmâčyeđevittâ+Num+Sg+Nom: kulmâčyeđevittâ
+    kulmâčyeđevittâ+Num+Sg+Gen: kuulmâčyeđeviiđâ
+    kulmâčyeđevittâ+Num+Sg+Acc: kulmâčyeđevittâ
+    kulmâčyeđevittâ+Num+Sg+Ill: kuulmâčyeđeviitân
+    kulmâčyeđevittâ+Num+Sg+Loc: kuulmâčyeđeviiđâst
+    kulmâčyeđevittâ+Num+Sg+Com: kulmáinčuođijnviiđáin
+    kulmâčyeđevittâ+Num+Sg+Abe: kuulmâčyeđeviđâttáá
+    kulmâčyeđevittâ+Num+Ess: kulmânčyettinvittân
+    kulmâčyeđevittâ+Num+Pl+Nom: kuulmahčyeđehviiđah
+    kulmâčyeđevittâ+Num+Pl+Gen: [kuulmâičuođijviiđâi, kuulmâičuođijviđâi]
+    kulmâčyeđevittâ+Num+Pl+Acc: kuulmâidčuođijdviiđâid
+    kulmâčyeđevittâ+Num+Pl+Ill: kulmáidčuođijdviiđáid
+    kulmâčyeđevittâ+Num+Pl+Loc: kuulmâinčuođijnviiđâin
+    kulmâčyeđevittâ+Num+Pl+Com: [kulmâičuođijviđâiguin, kuulmâičuođijviđâiguin]
+    kulmâčyeđevittâ+Num+Pl+Abe: [kulmâičuođijviđâittáá, kuulmâičuođijviđâittáá]
+
+  Numeral - čiččâmčyeđekäävci:
+    čiččâmčyeđekäävci+Num+Sg+Nom: čiččâmčyeđekäävci
+    čiččâmčyeđekäävci+Num+Sg+Gen: čiččâmčyeđekäävci
+    čiččâmčyeđekäävci+Num+Sg+Acc: čiččâmčyeđekäävci
+    čiččâmčyeđekäävci+Num+Sg+Ill: čiččâmčyeđekáávcán
+    čiččâmčyeđekäävci+Num+Sg+Loc: čiččâmčyeđekäävcist
+    čiččâmčyeđekäävci+Num+Sg+Com: čiččâmáinčuođijnkavccijn
+    čiččâmčyeđekäävci+Num+Sg+Abe: čiččâmčyeđekävcittáá
+    čiččâmčyeđekäävci+Num+Ess: čiččâmčyettinkäävcin
+    čiččâmčyeđekäävci+Num+Pl+Nom: čiččâmehčyeđehkäävcih
+    čiččâmčyeđekäävci+Num+Pl+Gen: [čiččâmijčuođijkaavcij, čiččâmijčuođijkavcij]
+    čiččâmčyeđekäävci+Num+Pl+Acc: čiččâmijdčuođijdkaavcijd
+    čiččâmčyeđekäävci+Num+Pl+Ill: čiččâmáidčuođijdkavccijd
+    čiččâmčyeđekäävci+Num+Pl+Loc: čiččâmijnčuođijnkaavcijn
+    čiččâmčyeđekäävci+Num+Pl+Com: čiččâmijčuođijkavcijguin
+    čiččâmčyeđekäävci+Num+Pl+Abe: čiččâmijčuođijkavcijttáá
+
+  Numeral - oovcečyeđelove:
+    oovcečyeđelove+Num+Sg+Nom: oovcečyeđelove
+    oovcečyeđelove+Num+Sg+Gen: oovcečyeđelove
+    oovcečyeđelove+Num+Sg+Acc: oovcečyeđelove
+    oovcečyeđelove+Num+Sg+Ill: oovcečyeđelohán
+    oovcečyeđelove+Num+Sg+Loc: oovcečyeđelovveest
+    oovcečyeđelove+Num+Sg+Com: ovccijnčuođijnluvvijn
+    oovcečyeđelove+Num+Sg+Abe: oovcečyeđelovettáá
+    oovcečyeđelove+Num+Ess: oovcenčyettinlovveen
+    oovcečyeđelove+Num+Pl+Nom: oovcehčyeđehloveh
+    oovcečyeđelove+Num+Pl+Gen: [oovcijčuođijluuvij, oovcijčuođijluvij, ovcijčuođijluuvij, ovcijčuođijluvij]
+    oovcečyeđelove+Num+Pl+Acc: oovcijdčuođijdluuvijd
+    oovcečyeđelove+Num+Pl+Ill: ovccijdčuođijdluvvijd
+    oovcečyeđelove+Num+Pl+Loc: oovcijnčuođijnluuvijn
+    oovcečyeđelove+Num+Pl+Com: [oovcijčuođijluvijguin, ovcijčuođijluvijguin]
+    oovcečyeđelove+Num+Pl+Abe: [oovcijčuođijluvijttáá, ovcijčuođijluvijttáá]
+
